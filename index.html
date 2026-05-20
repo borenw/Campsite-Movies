@@ -47,10 +47,7 @@
   .card.hero:hover { box-shadow: 0 24px 64px rgba(0,0,0,0.6),0 0 0 1px rgba(245,166,35,0.38); }
   .card.sci { border-color: rgba(88,166,255,0.25); box-shadow: 0 0 0 1px rgba(88,166,255,0.1); }
   .card.sci:hover { border-color: rgba(88,166,255,0.45); box-shadow: 0 20px 60px rgba(0,0,0,0.5),0 0 0 1px rgba(88,166,255,0.2); }
-  /* Full card IMDB link stretched over entire card */
   .card-imdb-link { position: absolute; inset: 0; z-index: 2; }
-
-  /* Portrait poster 2:3 */
   .poster-link { display: block; text-decoration: none; flex-shrink: 0; position: relative; }
   .poster-wrap { width: 100%; aspect-ratio: 2 / 3; overflow: hidden; background: #0a0d12; position: relative; }
   .card.hero .poster-wrap { width: 200px; aspect-ratio: 2 / 3; }
@@ -65,7 +62,6 @@
   .pt-new   { background: rgba(196,116,255,0.25); border-color: rgba(196,116,255,0.5); color: #c678ff; }
   .pt-free  { background: rgba(63,185,80,0.2); border-color: rgba(63,185,80,0.45); color: #3fb950; }
   .pt-sci   { background: rgba(88,166,255,0.2); border-color: rgba(88,166,255,0.45); color: #58a6ff; }
-
   .card-body { padding: 20px; display: flex; flex-direction: column; gap: 11px; flex: 1; }
   .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
   .movie-title { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; line-height: 1.25; color: var(--text); }
@@ -121,12 +117,10 @@ const movies = [
     title: "The Thinking Game",
     year: 2024, match: 98, hero: false, sci: true, best: false,
     section: "🔬 Science Specials — for the curious minds in the group",
-    // Portrait poster from Wikipedia (reliable .jpg)
     poster: "https://upload.wikimedia.org/wikipedia/en/3/35/Thinking_game.jpg",
-    fallback: "https://www.thinkingGamefilm.com/img/poster.jpg",
     imdb: "https://www.imdb.com/title/tt32150119/",
-    aud: [["parents ★★★","ac-parents"],["kids curious","ac-kids"],["all ages","ac-all"]],
-    reason: "The AlphaFold story — how DeepMind's AI cracked a 50-year-old biology grand challenge and won the 2024 Nobel Prize in Chemistry. Directed by Greg Kohs over five years, it follows Demis Hassabis from chess prodigy to AI pioneer. For biotech and AI professionals this is unmissable and genuinely thrilling. Kids may not follow every molecular detail but will be gripped by the human drama of a team racing to solve the impossible. 230M+ views. Free on YouTube.",
+    aud: [["parents","ac-parents"],["kids","ac-kids"],["all ages","ac-all"]],
+    reason: "The true story of how a team of scientists used AI to crack a 50-year-old mystery in biology — and won the 2024 Nobel Prize in Chemistry for it. Follows founder Demis Hassabis from childhood chess prodigy to one of the most important scientific breakthroughs of our time. Genuinely gripping for adults; kids will be drawn in by the human drama of a team chasing the impossible. 230M+ views. Free on YouTube.",
     stream: "Free on YouTube",
     tags: [["98% match","pt-match"],["Free","pt-free"],["Nobel 2024","pt-sci"]]
   },
@@ -135,10 +129,9 @@ const movies = [
     year: 2025, match: 96, hero: false, sci: true, best: false,
     section: null,
     poster: "https://m.media-amazon.com/images/M/MV5BN2I2ZjI0YWItM2I3My00NGE3LTk5ZDgtM2M2MWY2ZjFlNmNiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-    fallback: "https://upload.wikimedia.org/wikipedia/en/5/5d/Ocean_with_David_Attenborough_poster.jpg",
     imdb: "https://www.imdb.com/title/tt33022710/",
-    aud: [["parents ★★★","ac-parents"],["all ages","ac-all"],["new 2025","ac-kids"]],
-    reason: "Attenborough's most urgent and visually breathtaking film, made at age 99. Stunning cinematography of coral reefs, kelp forests, and deep ocean ecosystems. Reveals destructive bottom trawling on camera for the very first time. Parents with biotech or biology backgrounds will connect deeply with the marine science and conservation message. All ages can follow it. 100% Rotten Tomatoes. Two Critics Choice Awards 2025.",
+    aud: [["parents","ac-parents"],["all ages","ac-all"],["new 2025","ac-kids"]],
+    reason: "Attenborough's most urgent film, made at age 99. Breathtaking underwater cinematography of coral reefs, kelp forests, and the deep ocean. Reveals the hidden damage of industrial fishing on camera for the very first time. Eye-opening and hopeful in equal measure — a film the whole family can watch and talk about around the campfire after. 100% Rotten Tomatoes. Two Critics Choice Awards 2025.",
     stream: "Disney+ / Hulu",
     tags: [["96% match","pt-match"],["New 2025","pt-new"]]
   },
@@ -149,7 +142,7 @@ const movies = [
     poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaE2-0dzgUVBKerLCx29wE84oDaDVoyAPZLA&s",
     imdb: "https://www.imdb.com/title/tt2283362/",
     aud: [["boys ★★★","ac-boys"],["parents","ac-parents"],["all ages","ac-all"]],
-    reason: "Still the safest bet for a mixed-age campsite crowd. Video-game-world premise with great comedy and action the boys will love, plus enough adult humour to keep the parents fully entertained. Not too intense for younger kids. The universal crowd-pleaser when you have three families to please at once.",
+    reason: "Still the safest bet for a mixed-age campsite crowd. Video-game-world premise with great comedy and action the kids will love, plus enough wit to keep the adults fully entertained. Not too intense for younger ones. The universal crowd-pleaser when you have three families to please at once.",
     stream: "Netflix / Prime",
     tags: [["93% match","pt-match"]]
   },
@@ -160,7 +153,7 @@ const movies = [
     poster: "https://m.media-amazon.com/images/I/7116Aa2ZkRL._AC_UF894,1000_QL80_.jpg",
     imdb: "https://www.imdb.com/title/tt0093779/",
     aud: [["all ages","ac-all"],["parents","ac-parents"],["sisters","ac-kids"]],
-    reason: "Timeless comedy-adventure with razor-sharp writing. Boys enjoy the swordfights, girls love the romance, and advanced-degree parents will appreciate the wit and legendary quotable dialogue. One of the most universally beloved films ever made.",
+    reason: "Timeless comedy-adventure with razor-sharp writing. Boys enjoy the swordfights, girls love the romance, and the adults will find themselves quoting it for days. One of the most universally beloved films ever made — somehow never gets old.",
     stream: "Disney+ / Rent",
     tags: [["91% match","pt-match"]]
   },
@@ -171,7 +164,7 @@ const movies = [
     poster: "https://m.media-amazon.com/images/I/91a1NMRga1L._AC_UF1000,1000_QL80_.jpg",
     imdb: "https://www.imdb.com/title/tt0108037/",
     aud: [["boys ★★★","ac-boys"],["parents","ac-parents"],["all ages","ac-all"]],
-    reason: "A perfect summer-nostalgia story. Boys aged 12 will see themselves in it immediately. Parents relive their own childhood. Gentle, funny, and safe for all ages with a heartfelt friendship theme that lands perfectly under the stars.",
+    reason: "A perfect summer-nostalgia story. The boys aged 12 will see themselves in it immediately. Parents will relive their own childhood. Gentle, funny, and safe for all ages with a heartfelt friendship theme that lands perfectly under the open stars.",
     stream: "Disney+ / Prime",
     tags: [["88% match","pt-match"]]
   },
@@ -182,7 +175,7 @@ const movies = [
     poster: "https://m.media-amazon.com/images/M/MV5BMTc3NTUzNTI4MV5BMl5BanBnXkFtZTgwNjU0NjU5NzE@._V1_FMjpg_UX1000_.jpg",
     imdb: "https://www.imdb.com/title/tt3040964/",
     aud: [["all ages","ac-all"],["kids","ac-kids"]],
-    reason: "Visually stunning in ways that pop on a projector under the open sky. The nature and ecosystem themes resonate with scientifically-minded parents. Safe for all ages and the immersive wilderness atmosphere is a perfect match for campsite viewing.",
+    reason: "Visually stunning in ways that truly pop on a projector under the open sky. The lush nature setting feels right at home on a campsite. Safe and engaging for all ages — younger kids love the animals, older ones appreciate the adventure.",
     stream: "Disney+",
     tags: [["86% match","pt-match"]]
   },
@@ -193,7 +186,7 @@ const movies = [
     poster: "https://m.media-amazon.com/images/M/MV5BMTg0MTU5ODkwM15BMl5BanBnXkFtZTYwMzgxNzY3._V1_FMjpg_UX1000_.jpg",
     imdb: "https://www.imdb.com/title/tt0311289/",
     aud: [["boys ★★★","ac-boys"],["parents","ac-parents"],["older kids","ac-kids"]],
-    reason: "Adventure, mystery, and layered storytelling that the 10–14 age group especially loves. Adults appreciate the structural cleverness. Slightly less accessible for very young kids but otherwise a firm crowd favourite.",
+    reason: "Adventure, mystery, and clever layered storytelling that the 10–14 age group especially loves. Adults enjoy following the plot threads too. Slightly less accessible for very young kids but otherwise a firm crowd favourite.",
     stream: "Disney+",
     tags: [["84% match","pt-match"]]
   },
@@ -204,7 +197,7 @@ const movies = [
     poster: "https://m.media-amazon.com/images/I/51ONn9xlCiL._AC_UF894,1000_QL80_.jpg",
     imdb: "https://www.imdb.com/title/tt0117008/",
     aud: [["sisters ★★★","ac-kids"],["all ages","ac-all"],["parents","ac-parents"]],
-    reason: "Wonderful for younger sisters and beloved by parents who appreciate its wit. Features a girl who loves books and learning — a character biotech-minded parents may especially enjoy sharing. Boys may be a little less engaged, which nudges it down the list.",
+    reason: "Wonderful for younger sisters and loved by the whole family. A story about a clever girl who finds her power — funny, heartfelt, and just a little bit magical. Adults will enjoy the sharp humour just as much as the kids.",
     stream: "Netflix / Rent",
     tags: [["80% match","pt-match"]]
   },
@@ -215,7 +208,7 @@ const movies = [
     poster: "https://upload.wikimedia.org/wikipedia/en/4/4b/Honey_I_Shrunk_the_kids.jpg",
     imdb: "https://www.imdb.com/title/tt0097523/",
     aud: [["kids","ac-kids"],["boys","ac-boys"],["all ages","ac-all"]],
-    reason: "Classic Disney adventure where tiny kids navigate a giant backyard — the outdoor setting mirrors camping in a funny way. A scientist parent may enjoy poking fun at the physics, which only adds to the laughs.",
+    reason: "Classic family adventure where tiny kids navigate a giant backyard — the outdoor setting feels right at home on a campsite. Lighthearted, funny, and full of imagination. A great pick when you want something easy and fun for all ages.",
     stream: "Disney+",
     tags: [["78% match","pt-match"]]
   },
@@ -226,7 +219,7 @@ const movies = [
     poster: "https://m.media-amazon.com/images/M/MV5BNTk1YzlhMTUtZmU5MC00NmRmLTlkZjItYzQ0NTY4Y2NiNzc4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     imdb: "https://www.imdb.com/title/tt4468740/",
     aud: [["kids","ac-kids"],["parents","ac-parents"],["younger sister","ac-all"]],
-    reason: "Genuinely clever adult humour underneath a warm, gentle exterior. Perfect for the youngest sibling. The 12-year-old boys may be less enthusiastic, which drops it lower for this group — but parents will quietly love it.",
+    reason: "Warm, gentle, and genuinely funny — with clever humour tucked in for the adults. Perfect for the youngest in the group. The older kids may be less enthused, but it is one of those rare films the whole family quietly enjoys together.",
     stream: "Max / Rent",
     tags: [["72% match","pt-match"]]
   }
